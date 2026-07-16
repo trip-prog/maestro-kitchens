@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAESTRO KITCHENS — Кухни на заказ по индивидуальному проекту</title>
+  <meta name="description" content="Авторские кухни на заказ: индивидуальный проект, премиальные материалы, гарантия 5 лет. Рассчитайте стоимость за 1 минуту в квиз-конфигураторе.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23141110'/><path d='M8 22V10l8 7 8-7v12' stroke='%23C9A227' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Maestro Kitchens — на главную">
+        <span class="logo__title">MAESTRO</span>
+        <span class="logo__sub">KITCHENS</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#works" class="nav__link">Проекты</a>
+        <a href="#process" class="nav__link">Как мы работаем</a>
+        <a href="#reviews" class="nav__link">Отзывы</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <a href="#quiz" class="btn btn--gold header__cta">Рассчитать кухню</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero__bg" role="img" aria-label="Тёмная кухня с островом и тёплой подсветкой"></div>
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <p class="hero__label reveal">Кухни на заказ · Москва и область</p>
+      <h1 class="hero__title reveal">Кухни, которые<br>вдохновляют</h1>
+      <p class="hero__text reveal">Авторский дизайн и безупречное качество<br>для вашего комфорта</p>
+      <div class="hero__actions reveal">
+        <a href="#quiz" class="btn btn--outline">Рассчитать стоимость</a>
+        <a href="#works" class="hero__link">
+          Смотреть проекты
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section class="features" id="about">
+    <div class="container">
+      <ul class="features__grid">
+        <li class="feature reveal">
+          <svg class="feature__icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+          <h3 class="feature__title">Индивидуальный проект</h3>
+          <p class="feature__text">Проектируем под вашу планировку, привычки и рост — до миллиметра</p>
+        </li>
+        <li class="feature reveal">
+          <svg class="feature__icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05"/><path d="M12 22.08V12"/></svg>
+          <h3 class="feature__title">Премиальные материалы</h3>
+          <p class="feature__text">Фасады Egger и Cleaf, фурнитура Blum и Hettich с доводчиками</p>
+        </li>
+        <li class="feature reveal">
+          <svg class="feature__icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          <h3 class="feature__title">Точность в деталях</h3>
+          <p class="feature__text">Лазерный замер, 3D-проект и контроль качества на каждом этапе</p>
+        </li>
+        <li class="feature reveal">
+          <svg class="feature__icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          <h3 class="feature__title">Гарантия 5 лет</h3>
+          <p class="feature__text">Официальный договор, гарантия на мебель и фурнитуру</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Quiz ===== -->
+  <section class="quiz" id="quiz">
+    <div class="quiz__glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="quiz__intro" id="quizIntro">
+        <h2 class="section-title reveal">Квиз-конфигуратор кухни</h2>
+        <p class="section-sub reveal">Ответьте на несколько вопросов и получите расчёт<br>стоимости вашей кухни за 1 минуту</p>
+        <button class="quiz__start reveal" id="quizStart" aria-label="Начать квиз-конфигуратор">
+          <span class="quiz__start-ring" aria-hidden="true"></span>
+          <span class="quiz__start-label">Старт</span>
+        </button>
+      </div>
+
+      <div class="quiz__card" id="quizCard" hidden>
+        <div class="quiz__progress" aria-hidden="true">
+          <div class="quiz__progress-bar" id="quizProgressBar"></div>
+        </div>
+        <div class="quiz__meta">
+          <span class="quiz__step-label" id="quizStepLabel">Шаг 1 из 6</span>
+          <button class="quiz__back" id="quizBack" hidden>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
+            Назад
+          </button>
+        </div>
+        <div class="quiz__body" id="quizBody" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Works ===== -->
+  <section class="works" id="works">
+    <div class="container">
+      <h2 class="section-title reveal">Наши работы</h2>
+      <p class="section-sub reveal">Каждый проект — отражение характера и образа жизни владельца</p>
+      <div class="works__grid">
+        <figure class="work reveal">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=75" alt="Тёмная кухня с деревянными фасадами и подсветкой" loading="lazy" width="900" height="600">
+          <figcaption class="work__caption">
+            <span class="work__name">Кухня «Графит»</span>
+            <span class="work__info">МДФ эмаль · 3,2 м · 21 день</span>
+          </figcaption>
+        </figure>
+        <figure class="work reveal">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=900&q=75" alt="Светлая кухня с островом" loading="lazy" width="900" height="600">
+          <figcaption class="work__caption">
+            <span class="work__name">Кухня «Милан»</span>
+            <span class="work__info">Шпон дуба · остров · 28 дней</span>
+          </figcaption>
+        </figure>
+        <figure class="work reveal">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=75" alt="Современная кухня в минималистичном стиле" loading="lazy" width="900" height="600">
+          <figcaption class="work__caption">
+            <span class="work__name">Кухня «Осло»</span>
+            <span class="work__info">Минимализм · 4,1 м · 24 дня</span>
+          </figcaption>
+        </figure>
+        <figure class="work reveal">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=75" alt="Кухня с тёплой подсветкой рабочей зоны" loading="lazy" width="900" height="600">
+          <figcaption class="work__caption">
+            <span class="work__name">Кухня «Терра»</span>
+            <span class="work__info">Пластик Egger · угловая · 19 дней</span>
+          </figcaption>
+        </figure>
+        <figure class="work reveal">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=75" alt="Кухня-гостиная с панорамными окнами" loading="lazy" width="900" height="600">
+          <figcaption class="work__caption">
+            <span class="work__name">Кухня «Люмен»</span>
+            <span class="work__info">Кварцевая столешница · П-образная</span>
+          </figcaption>
+        </figure>
+        <figure class="work reveal">
+          <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=900&q=75" alt="Классическая кухня с фрезерованными фасадами" loading="lazy" width="900" height="600">
+          <figcaption class="work__caption">
+            <span class="work__name">Кухня «Верона»</span>
+            <span class="work__info">Классика · массив ясеня · 30 дней</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Stats ===== -->
+  <section class="stats">
+    <div class="container stats__grid">
+      <div class="stat reveal">
+        <span class="stat__value" data-count="8" data-suffix="+">0</span>
+        <span class="stat__label">лет опыта</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__value" data-count="3500" data-suffix="+">0</span>
+        <span class="stat__label">проектов</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__value">20–30 <em>дней</em></span>
+        <span class="stat__label">срок изготовления</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat__value" data-count="100" data-suffix="%">0</span>
+        <span class="stat__label">довольных клиентов</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Process ===== -->
+  <section class="process" id="process">
+    <div class="container">
+      <h2 class="section-title reveal">Как мы работаем</h2>
+      <p class="section-sub reveal">От заявки до готовой кухни — пять понятных этапов</p>
+      <ol class="process__grid">
+        <li class="step reveal">
+          <span class="step__num">01</span>
+          <h3 class="step__title">Заявка</h3>
+          <p class="step__text">Оставляете заявку — дизайнер связывается в течение 15 минут</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">02</span>
+          <h3 class="step__title">Замер</h3>
+          <p class="step__text">Бесплатный лазерный замер в удобное для вас время</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">03</span>
+          <h3 class="step__title">Дизайн-проект</h3>
+          <p class="step__text">3D-визуализация вашей кухни и точная смета без скрытых платежей</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">04</span>
+          <h3 class="step__title">Изготовление</h3>
+          <p class="step__text">Производство на собственной фабрике за 20–30 дней</p>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">05</span>
+          <h3 class="step__title">Доставка и сборка</h3>
+          <p class="step__text">Аккуратный монтаж, уборка и гарантия 5 лет по договору</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== Reviews ===== -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <h2 class="section-title reveal">Отзывы клиентов</h2>
+      <div class="reviews__slider reveal" id="reviewsSlider">
+        <div class="reviews__track" id="reviewsTrack">
+          <blockquote class="review">
+            <svg class="review__quote" width="40" height="40" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            <p class="review__text">Дизайн нашей кухни полностью отражает наш стиль. Всё продумано до мелочей — от подсветки до доводчиков. Уложились точно в срок.</p>
+            <footer class="review__author">Дмитрий и Ольга, г. Санкт-Петербург</footer>
+          </blockquote>
+          <blockquote class="review">
+            <svg class="review__quote" width="40" height="40" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            <p class="review__text">Сравнивали пять компаний — здесь единственные, кто предложил решение под нестандартную нишу. Кухня встала идеально, зазоров нет вообще.</p>
+            <footer class="review__author">Анна, г. Москва</footer>
+          </blockquote>
+          <blockquote class="review">
+            <svg class="review__quote" width="40" height="40" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+            <p class="review__text">Понравился подход: сначала посчитали в конфигураторе, потом дизайнер уточнил детали. Итоговая цена не отличалась от предварительной.</p>
+            <footer class="review__author">Сергей, г. Одинцово</footer>
+          </blockquote>
+        </div>
+        <div class="reviews__nav">
+          <button class="reviews__arrow" id="reviewPrev" aria-label="Предыдущий отзыв">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
+          </button>
+          <div class="reviews__dots" id="reviewDots" role="tablist" aria-label="Переключение отзывов"></div>
+          <button class="reviews__arrow" id="reviewNext" aria-label="Следующий отзыв">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta">
+    <div class="container cta__inner reveal">
+      <h2 class="cta__title">Готовы обсудить вашу кухню?</h2>
+      <p class="cta__text">Пройдите конфигуратор или просто оставьте телефон — дизайнер перезвонит и ответит на вопросы</p>
+      <a href="#quiz" class="btn btn--gold">Рассчитать стоимость</a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo">
+          <span class="logo__title">MAESTRO</span>
+          <span class="logo__sub">KITCHENS</span>
+        </a>
+        <p class="footer__note">Кухни на заказ по индивидуальному проекту.<br>Собственное производство, гарантия 5 лет.</p>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Навигация</h4>
+        <a href="#about" class="footer__link">О нас</a>
+        <a href="#works" class="footer__link">Проекты</a>
+        <a href="#process" class="footer__link">Как мы работаем</a>
+        <a href="#reviews" class="footer__link">Отзывы</a>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__heading">Контакты</h4>
+        <a href="tel:+74950000000" class="footer__link">+7 (495) 000-00-00</a>
+        <a href="mailto:hello@maestro-kitchens.ru" class="footer__link">hello@maestro-kitchens.ru</a>
+        <p class="footer__link footer__link--muted">Москва, ул. Складочная, 1 — шоурум по записи</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Maestro Kitchens. Демонстрационный лендинг.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
