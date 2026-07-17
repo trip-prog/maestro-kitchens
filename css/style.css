@@ -1,20 +1,20 @@
 /* ============ Tokens ============ */
 :root {
-  --bg: #0e0c0a;
-  --bg-soft: #15120f;
-  --bg-card: #1b1713;
-  --border: rgba(201, 162, 39, 0.14);
-  --border-soft: rgba(255, 255, 255, 0.07);
-  --text: #ece7df;
-  --text-muted: #a49c8f;
-  --gold: #c9a227;
-  --gold-soft: #e3c766;
-  --gold-dim: rgba(201, 162, 39, 0.55);
+  --bg: #faf6f0;
+  --bg-soft: #f3ece1;
+  --bg-card: #ffffff;
+  --border: rgba(180, 90, 51, 0.2);
+  --border-soft: rgba(60, 45, 35, 0.12);
+  --text: #2e241c;
+  --text-muted: #7d6f61;
+  --terra: #b45a33;
+  --terra-soft: #cf7247;
+  --terra-dim: rgba(180, 90, 51, 0.5);
   --font-display: "Playfair Display", Georgia, serif;
   --font-body: "Manrope", -apple-system, "Segoe UI", sans-serif;
   --container: 1180px;
   --radius: 14px;
-  --shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  --shadow: 0 24px 60px rgba(60, 45, 35, 0.16);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -35,7 +35,7 @@ img { display: block; max-width: 100%; height: auto; }
 ul, ol { list-style: none; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
-:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+:focus-visible { outline: 2px solid var(--terra); outline-offset: 3px; border-radius: 4px; }
 
 .container { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
 
@@ -75,23 +75,23 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 }
 .btn:active { transform: scale(0.97); }
 .btn--gold {
-  background: linear-gradient(135deg, var(--gold-soft), var(--gold));
-  color: #171205;
-  box-shadow: 0 8px 28px rgba(201, 162, 39, 0.28);
+  background: linear-gradient(135deg, var(--terra-soft), var(--terra));
+  color: #fff;
+  box-shadow: 0 8px 28px rgba(180, 90, 51, 0.28);
 }
 .btn--gold:hover {
-  box-shadow: 0 10px 36px rgba(201, 162, 39, 0.45);
+  box-shadow: 0 10px 36px rgba(180, 90, 51, 0.45);
   transform: translateY(-2px);
 }
 .btn--outline {
-  border: 1px solid var(--gold-dim);
+  border: 1px solid var(--terra-dim);
   color: var(--text);
-  background: rgba(14, 12, 10, 0.35);
+  background: rgba(255, 255, 255, 0.45);
   backdrop-filter: blur(6px);
 }
 .btn--outline:hover {
-  background: rgba(201, 162, 39, 0.14);
-  border-color: var(--gold);
+  background: rgba(180, 90, 51, 0.12);
+  border-color: var(--terra);
 }
 
 /* ============ Header ============ */
@@ -104,7 +104,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   border-bottom: 1px solid transparent;
 }
 .header--scrolled {
-  background: rgba(14, 12, 10, 0.85);
+  background: rgba(250, 246, 240, 0.88);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   padding: 12px 0;
@@ -125,7 +125,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .logo__sub {
   font-size: 0.62rem;
   letter-spacing: 0.52em;
-  color: var(--gold);
+  color: var(--terra);
   font-weight: 600;
   text-transform: uppercase;
 }
@@ -143,7 +143,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   position: absolute;
   left: 0; bottom: 0;
   width: 100%; height: 1px;
-  background: var(--gold);
+  background: var(--terra);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.28s var(--ease);
@@ -190,7 +190,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(100deg, rgba(14, 12, 10, 0.93) 25%, rgba(14, 12, 10, 0.55) 60%, rgba(14, 12, 10, 0.35) 100%),
+    linear-gradient(100deg, rgba(250, 246, 240, 0.95) 25%, rgba(250, 246, 240, 0.62) 60%, rgba(250, 246, 240, 0.3) 100%),
     linear-gradient(to top, var(--bg) 0%, transparent 30%);
 }
 .hero__content { position: relative; z-index: 1; padding-top: 80px; }
@@ -198,7 +198,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   font-size: 0.78rem;
   letter-spacing: 0.3em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--terra);
   margin-bottom: 26px;
   font-weight: 600;
 }
@@ -227,13 +227,13 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   transition: color 0.2s ease, gap 0.25s var(--ease);
   padding: 12px 0;
 }
-.hero__link:hover { color: var(--gold-soft); gap: 13px; }
+.hero__link:hover { color: var(--terra-soft); gap: 13px; }
 .hero__scroll {
   position: absolute;
   bottom: 34px; left: 50%;
   transform: translateX(-50%);
   width: 24px; height: 40px;
-  border: 1.5px solid rgba(236, 231, 223, 0.3);
+  border: 1.5px solid rgba(46, 36, 28, 0.3);
   border-radius: 14px;
   display: flex;
   justify-content: center;
@@ -242,7 +242,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .hero__scroll span {
   width: 3px; height: 8px;
   border-radius: 2px;
-  background: var(--gold);
+  background: var(--terra);
   animation: scrollHint 1.8s ease-in-out infinite;
 }
 @keyframes scrollHint {
@@ -258,7 +258,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   gap: 40px 32px;
 }
 .feature { text-align: left; }
-.feature__icon { color: var(--gold); margin-bottom: 18px; }
+.feature__icon { color: var(--terra); margin-bottom: 18px; }
 .feature__title {
   font-size: 1.02rem;
   font-weight: 600;
@@ -279,7 +279,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   top: 50%; left: 50%;
   width: 720px; height: 720px;
   transform: translate(-50%, -50%);
-  background: radial-gradient(circle, rgba(201, 162, 39, 0.09) 0%, transparent 62%);
+  background: radial-gradient(circle, rgba(180, 90, 51, 0.09) 0%, transparent 62%);
   pointer-events: none;
 }
 .quiz__intro { position: relative; text-align: center; }
@@ -300,7 +300,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  background: conic-gradient(from 0deg, transparent 0%, var(--gold) 22%, var(--gold-soft) 32%, transparent 55%);
+  background: conic-gradient(from 0deg, transparent 0%, var(--terra) 22%, var(--terra-soft) 32%, transparent 55%);
   animation: ringSpin 3.2s linear infinite;
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
   mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 calc(100% - 2px));
@@ -310,7 +310,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  box-shadow: 0 0 70px rgba(201, 162, 39, 0.35), inset 0 0 40px rgba(201, 162, 39, 0.08);
+  box-shadow: 0 0 70px rgba(180, 90, 51, 0.3), inset 0 0 40px rgba(180, 90, 51, 0.07);
 }
 .quiz__start-label {
   position: relative;
@@ -333,7 +333,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .quiz__progress {
   height: 3px;
   border-radius: 3px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(60, 45, 35, 0.1);
   overflow: hidden;
   margin-bottom: 18px;
 }
@@ -341,7 +341,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   height: 100%;
   width: 0;
   border-radius: 3px;
-  background: linear-gradient(90deg, var(--gold), var(--gold-soft));
+  background: linear-gradient(90deg, var(--terra), var(--terra-soft));
   transition: width 0.4s var(--ease);
 }
 .quiz__meta {
@@ -367,7 +367,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   padding: 8px 10px;
   border-radius: 6px;
 }
-.quiz__back:hover { color: var(--gold-soft); }
+.quiz__back:hover { color: var(--terra-soft); }
 
 .quiz__question {
   font-family: var(--font-display);
@@ -390,16 +390,16 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
   min-height: 48px;
   border: 1px solid var(--border-soft);
   border-radius: 10px;
-  background: rgba(255, 255, 255, 0.025);
+  background: rgba(60, 45, 35, 0.03);
   text-align: left;
   transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s var(--ease);
 }
 .quiz__option:hover {
-  border-color: var(--gold-dim);
-  background: rgba(201, 162, 39, 0.07);
+  border-color: var(--terra-dim);
+  background: rgba(180, 90, 51, 0.07);
   transform: translateY(-2px);
 }
-.quiz__option svg { color: var(--gold); }
+.quiz__option svg { color: var(--terra); }
 .quiz__option-name { font-weight: 600; font-size: 0.97rem; }
 .quiz__option-hint { font-size: 0.8rem; color: var(--text-muted); font-weight: 300; }
 
@@ -407,7 +407,7 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 .quiz__slider-value {
   font-family: var(--font-display);
   font-size: 2.4rem;
-  color: var(--gold-soft);
+  color: var(--terra-soft);
   text-align: center;
   margin-bottom: 22px;
   font-variant-numeric: tabular-nums;
@@ -419,7 +419,7 @@ input[type="range"].quiz__range {
   -webkit-appearance: none;
   height: 4px;
   border-radius: 4px;
-  background: linear-gradient(90deg, var(--gold) var(--fill, 40%), rgba(255,255,255,0.12) var(--fill, 40%));
+  background: linear-gradient(90deg, var(--terra) var(--fill, 40%), rgba(60, 45, 35, 0.14) var(--fill, 40%));
   cursor: pointer;
 }
 input[type="range"].quiz__range::-webkit-slider-thumb {
@@ -427,17 +427,17 @@ input[type="range"].quiz__range::-webkit-slider-thumb {
   -webkit-appearance: none;
   width: 26px; height: 26px;
   border-radius: 50%;
-  background: var(--gold-soft);
+  background: var(--terra-soft);
   border: 4px solid var(--bg-card);
-  box-shadow: 0 0 0 1px var(--gold), 0 4px 14px rgba(0,0,0,0.5);
+  box-shadow: 0 0 0 1px var(--terra), 0 4px 14px rgba(60, 45, 35, 0.25);
   cursor: grab;
 }
 input[type="range"].quiz__range::-moz-range-thumb {
   width: 18px; height: 18px;
   border-radius: 50%;
-  background: var(--gold-soft);
+  background: var(--terra-soft);
   border: 4px solid var(--bg-card);
-  box-shadow: 0 0 0 1px var(--gold), 0 4px 14px rgba(0,0,0,0.5);
+  box-shadow: 0 0 0 1px var(--terra), 0 4px 14px rgba(60, 45, 35, 0.25);
   cursor: grab;
 }
 .quiz__slider-marks {
@@ -455,19 +455,19 @@ input[type="range"].quiz__range::-moz-range-thumb {
 .quiz__form { display: flex; flex-direction: column; gap: 18px; }
 .quiz__field { display: flex; flex-direction: column; gap: 7px; }
 .quiz__label { font-size: 0.85rem; font-weight: 600; color: var(--text-muted); }
-.quiz__label em { color: var(--gold); font-style: normal; }
+.quiz__label em { color: var(--terra); font-style: normal; }
 .quiz__input {
   font: inherit;
   color: var(--text);
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(60, 45, 35, 0.04);
   border: 1px solid var(--border-soft);
   border-radius: 8px;
   padding: 14px 16px;
   min-height: 48px;
   transition: border-color 0.2s ease, background 0.2s ease;
 }
-.quiz__input::placeholder { color: rgba(164, 156, 143, 0.55); }
-.quiz__input:focus { outline: none; border-color: var(--gold-dim); background: rgba(201, 162, 39, 0.05); }
+.quiz__input::placeholder { color: rgba(125, 111, 97, 0.6); }
+.quiz__input:focus { outline: none; border-color: var(--terra-dim); background: rgba(180, 90, 51, 0.05); }
 .quiz__input--error { border-color: #d9564a; }
 .quiz__error { font-size: 0.8rem; color: #e07a70; display: none; }
 .quiz__error--show { display: block; }
@@ -485,7 +485,7 @@ input[type="range"].quiz__range::-moz-range-thumb {
 .quiz__result-price {
   font-family: var(--font-display);
   font-size: clamp(1.9rem, 5vw, 2.7rem);
-  color: var(--gold-soft);
+  color: var(--terra-soft);
   margin-bottom: 10px;
   font-variant-numeric: tabular-nums;
 }
@@ -503,19 +503,19 @@ input[type="range"].quiz__range::-moz-range-thumb {
   border-radius: 100px;
   border: 1px solid var(--border);
   color: var(--text-muted);
-  background: rgba(201, 162, 39, 0.05);
+  background: rgba(180, 90, 51, 0.05);
 }
 .quiz__success { text-align: center; padding: 26px 0 10px; }
 .quiz__success-icon {
   width: 74px; height: 74px;
   border-radius: 50%;
-  border: 1.5px solid var(--gold);
+  border: 1.5px solid var(--terra);
   display: flex;
   align-items: center;
   justify-content: center;
   margin: 0 auto 24px;
-  color: var(--gold-soft);
-  box-shadow: 0 0 44px rgba(201, 162, 39, 0.25);
+  color: var(--terra-soft);
+  box-shadow: 0 0 44px rgba(180, 90, 51, 0.22);
 }
 .quiz__success-title {
   font-family: var(--font-display);
@@ -559,7 +559,7 @@ input[type="range"].quiz__range::-moz-range-thumb {
 }
 .work:hover .work__caption { transform: translateY(0); opacity: 1; }
 .work__name { font-family: var(--font-display); font-size: 1.15rem; }
-.work__info { font-size: 0.8rem; color: var(--gold-soft); letter-spacing: 0.04em; }
+.work__info { font-size: 0.8rem; color: var(--terra-soft); letter-spacing: 0.04em; }
 @media (hover: none) {
   .work__caption { transform: none; opacity: 1; }
   .work img { filter: brightness(0.85); }
@@ -582,7 +582,7 @@ input[type="range"].quiz__range::-moz-range-thumb {
   display: block;
   font-family: var(--font-display);
   font-size: clamp(2rem, 4vw, 2.9rem);
-  color: var(--gold-soft);
+  color: var(--terra-soft);
   line-height: 1.1;
   font-variant-numeric: tabular-nums;
 }
@@ -609,7 +609,7 @@ input[type="range"].quiz__range::-moz-range-thumb {
   font-family: var(--font-display);
   font-size: 2.6rem;
   color: transparent;
-  -webkit-text-stroke: 1px var(--gold-dim);
+  -webkit-text-stroke: 1px var(--terra-dim);
   display: block;
   margin-bottom: 14px;
   line-height: 1;
@@ -633,7 +633,7 @@ input[type="range"].quiz__range::-moz-range-thumb {
   text-align: center;
   padding: 0 20px;
 }
-.review__quote { color: var(--gold-dim); margin: 0 auto 22px; opacity: 0.75; }
+.review__quote { color: var(--terra-dim); margin: 0 auto 22px; opacity: 0.75; }
 .review__text {
   font-family: var(--font-display);
   font-size: clamp(1.15rem, 2.4vw, 1.45rem);
@@ -643,7 +643,7 @@ input[type="range"].quiz__range::-moz-range-thumb {
 }
 .review__author {
   font-size: 0.85rem;
-  color: var(--gold-soft);
+  color: var(--terra-soft);
   letter-spacing: 0.08em;
 }
 .reviews__nav {
@@ -663,17 +663,17 @@ input[type="range"].quiz__range::-moz-range-thumb {
   color: var(--text-muted);
   transition: border-color 0.2s ease, color 0.2s ease;
 }
-.reviews__arrow:hover { border-color: var(--gold-dim); color: var(--gold-soft); }
+.reviews__arrow:hover { border-color: var(--terra-dim); color: var(--terra-soft); }
 .reviews__dots { display: flex; gap: 10px; }
 .reviews__dot {
   width: 8px; height: 8px;
   min-width: 8px;
   padding: 0;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.18);
+  background: rgba(60, 45, 35, 0.18);
   transition: background 0.25s ease, transform 0.25s ease;
 }
-.reviews__dot--active { background: var(--gold); transform: scale(1.3); }
+.reviews__dot--active { background: var(--terra); transform: scale(1.3); }
 
 /* ============ CTA ============ */
 .cta { padding: 120px 0; position: relative; overflow: hidden; }
@@ -683,7 +683,7 @@ input[type="range"].quiz__range::-moz-range-thumb {
   top: 50%; left: 50%;
   width: 900px; height: 500px;
   transform: translate(-50%, -50%);
-  background: radial-gradient(ellipse, rgba(201, 162, 39, 0.08) 0%, transparent 65%);
+  background: radial-gradient(ellipse, rgba(180, 90, 51, 0.08) 0%, transparent 65%);
   pointer-events: none;
 }
 .cta__inner { position: relative; text-align: center; max-width: 620px; }
@@ -712,7 +712,7 @@ input[type="range"].quiz__range::-moz-range-thumb {
   font-size: 0.78rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--terra);
   margin-bottom: 18px;
   font-weight: 600;
 }
@@ -723,14 +723,14 @@ input[type="range"].quiz__range::-moz-range-thumb {
   transition: color 0.2s ease;
   padding: 2px 0;
 }
-a.footer__link:hover { color: var(--gold-soft); }
+a.footer__link:hover { color: var(--terra-soft); }
 .footer__link--muted { font-weight: 300; font-size: 0.85rem; }
 .footer__bottom {
   border-top: 1px solid var(--border-soft);
   padding-top: 22px;
   padding-bottom: 26px;
   font-size: 0.8rem;
-  color: rgba(164, 156, 143, 0.7);
+  color: rgba(125, 111, 97, 0.75);
 }
 
 /* ============ Reveal animation ============ */
@@ -765,7 +765,7 @@ a.footer__link:hover { color: var(--gold-soft); }
     top: 0; right: 0;
     height: 100dvh;
     width: min(320px, 82vw);
-    background: rgba(14, 12, 10, 0.97);
+    background: rgba(250, 246, 240, 0.97);
     backdrop-filter: blur(18px);
     flex-direction: column;
     gap: 8px;
